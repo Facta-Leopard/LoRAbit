@@ -1,0 +1,4 @@
+/* LoRAbit 색: 기존 사이트 accent(라이트 #a44f38 / 다크 #e6802e) + 아이콘의 분홍 귀·크림 종이·라떼 갈색.
+   대비: 라이트 accent/흰색 5.6:1, 흰 글자/accent 5.6:1 · 다크 accent/#141618 6.5:1, on-accent/accent 6.8:1 */
+:root{--accent:#a44f38;--on-accent:#ffffff;--wash-1:#f3b0ba;--wash-2:#e8c48c;--wash-3:#c99a7a}
+@media (prefers-color-scheme:dark){:root{--accent:#e6802e;--on-accent:#1a0e05;--wash-1:#c97f8a;--wash-2:#b8925a;--wash-3:#8a6a50}}

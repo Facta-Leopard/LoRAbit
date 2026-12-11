@@ -1,103 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LoRAbit</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #111111;
-      --card: #1b1b1b;
-      --text: #f4f4f4;
-      --muted: #b8b8b8;
-      --line: #313131;
-      --link: #8ec5ff;
-      --accent: #e6802e;
-    }
-    @media (prefers-color-scheme: light) {
-      :root {
-        --bg: #f8f3ef;
-        --card: #ffffff;
-        --text: #1d1d1f;
-        --muted: #62646a;
-        --line: #e4d7ce;
-        --link: #a44f38;
-        --accent: #a44f38;
-      }
-    }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
-    main {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 48px 20px 72px;
-    }
-    section {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 22px;
-      padding: 32px;
-      margin-bottom: 24px;
-    }
-    h1 {
-      margin: 0 0 10px;
-      font-size: clamp(2.2rem, 7vw, 4.4rem);
-      line-height: 1;
-    }
-    h2 { margin-top: 0; line-height: 1.25; }
-    p, li { font-size: 1rem; }
-    .tagline { color: var(--muted); font-size: 1.15rem; max-width: 720px; }
-    .links a {
-      display: inline-block;
-      margin: 10px 14px 0 0;
-      color: var(--link);
-      font-weight: 700;
-    }
-    .badge {
-      display: inline-block;
-      color: var(--accent);
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      font-size: 0.78rem;
-      margin-bottom: 16px;
-    }
-    ul { padding-left: 1.2rem; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>LoRAbit</title>
+<meta name="description" content="LoRAbit organizes a local MLX LoRA workflow: datasets, model inspection, preflight checks, training, and export.">
+<link rel="icon" href="assets/img/icon.webp">
+<link rel="stylesheet" href="assets/kit.css?v=3">
+<link rel="stylesheet" href="assets/theme.css?v=3">
+<script src="assets/site.js?v=3"></script>
+<script src="assets/kit.js?v=3"></script>
 </head>
-<body>
-  <main>
-    <section>
-      <span class="badge">MLX LoRA Workspace</span>
-      <h1>LoRAbit</h1>
-      <p class="tagline">LoRAbit helps organize an MLX-based local LoRA workflow: prepare datasets, inspect model folders, run preflight checks, train adapters, and export results from one workspace.</p>
-      <p class="links">
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="support.html">Support</a>
-        <a href="https://github.com/Facta-Leopard/LoRAbit">Project Repository</a>
-      </p>
-    </section>
-
-    <section>
-      <h2>What LoRAbit is for</h2>
-      <ul>
-        <li>Local session-based LoRA training workflows</li>
-        <li>Dataset preparation from supported local files and folders</li>
-        <li>Conservative preflight checks before training</li>
-        <li>MLX adapter and inference-ready export organization</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Contact</h2>
-      <p>For privacy, support, feedback, or partnership inquiries, contact <a href="mailto:shteosis@gmail.com">shteosis@gmail.com</a>.</p>
-    </section>
-  </main>
+<body data-page="home">
+<div id="lg-nav"></div>
+<main id="top">
+<section class="app-hero"><div class="wrap">
+<img class="app-icon" src="assets/img/icon.webp" alt="LoRAbit" width="128" height="128">
+<div data-l="en"><p class="eyebrow">MLX LoRA Workspace</p><h1 class="h-hero">LoRAbit</h1><p class="lead">Manage dataset preparation, MLX LoRA training, and result export locally.</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/lorabit/id6763971665" target="_blank" rel="noopener">App Store</a><a class="gbtn" href="support.html">Support</a></div><p class="plat">Mac</p></div>
+<div data-l="ko"><p class="eyebrow">MLX LoRA Workspace</p><h1 class="h-hero">LoRAbit</h1><p class="lead">데이터 준비부터 MLX LoRA 학습과 결과 내보내기까지 로컬에서 관리합니다.</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/lorabit/id6763971665" target="_blank" rel="noopener">App Store</a><a class="gbtn" href="support.html">지원</a></div><p class="plat">Mac</p></div>
+<div data-l="de"><p class="eyebrow">MLX LoRA Workspace</p><h1 class="h-hero">LoRAbit</h1><p class="lead">Verwaltet Datenvorbereitung, MLX-LoRA-Training und den Export der Ergebnisse lokal.</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/lorabit/id6763971665" target="_blank" rel="noopener">App Store</a><a class="gbtn" href="support.html">Support</a></div><p class="plat">Mac</p></div>
+<div data-l="fr"><p class="eyebrow">MLX LoRA Workspace</p><h1 class="h-hero">LoRAbit</h1><p class="lead">Gère localement la préparation des données, l’entraînement LoRA avec MLX et l’exportation des résultats.</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/lorabit/id6763971665" target="_blank" rel="noopener">App Store</a><a class="gbtn" href="support.html">Assistance</a></div><p class="plat">Mac</p></div>
+<div data-l="ja"><p class="eyebrow">MLX LoRA Workspace</p><h1 class="h-hero">LoRAbit</h1><p class="lead">データ準備からMLXによるLoRA学習、結果の書き出しまでをローカルで管理します。</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/lorabit/id6763971665" target="_blank" rel="noopener">App Store</a><a class="gbtn" href="support.html">サポート</a></div><p class="plat">Mac</p></div>
+<div data-l="es"><p class="eyebrow">MLX LoRA Workspace</p><h1 class="h-hero">LoRAbit</h1><p class="lead">Gestiona localmente la preparación de datos, el entrenamiento LoRA con MLX y la exportación de resultados.</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/lorabit/id6763971665" target="_blank" rel="noopener">App Store</a><a class="gbtn" href="support.html">Soporte</a></div><p class="plat">Mac</p></div>
+</div></section>
+<section class="sec"><div class="wrap">
+<div data-l="en"><h2 class="h-l center">From dataset to adapter, in one workspace.</h2><p class="sec-sub">LoRAbit helps organize an MLX-based local LoRA workflow: prepare datasets, inspect model folders, run preflight checks, train adapters, and export results from one workspace.</p><div class="gcard feat"><div><h3>Session-based workflow</h3><p>Keep local LoRA training organized as sessions in one workspace.</p></div><div><h3>Dataset preparation</h3><p>Prepare datasets from supported local files and folders.</p></div><div><h3>Model inspection</h3><p>Inspect local model folders and review a compatibility report.</p></div><div><h3>Preflight checks</h3><p>Run conservative checks before training and read the preflight summary.</p></div><div><h3>MLX training</h3><p>Train LoRA adapters with MLX and follow each run with a training overview and run log.</p></div><div><h3>Export</h3><p>Organize MLX adapters and inference-ready exports.</p></div></div></div>
+<div data-l="ko"><h2 class="h-l center">데이터셋부터 어댑터까지, 워크스페이스 하나로.</h2><p class="sec-sub">LoRAbit는 MLX 기반 로컬 LoRA 작업을 정리해 줍니다. 데이터셋 준비, 모델 폴더 검사, preflight 점검, 어댑터 학습, 결과 내보내기를 한 워크스페이스에서 합니다.</p><div class="gcard feat"><div><h3>세션 기반 작업</h3><p>로컬 LoRA 학습을 워크스페이스 안의 세션 단위로 정리합니다.</p></div><div><h3>데이터셋 준비</h3><p>지원하는 로컬 파일과 폴더로 데이터셋을 준비합니다.</p></div><div><h3>모델 검사</h3><p>로컬 모델 폴더를 검사하고 호환성 보고서를 확인합니다.</p></div><div><h3>Preflight 점검</h3><p>학습 전에 보수적인 점검을 실행하고 preflight 요약을 확인합니다.</p></div><div><h3>MLX 학습</h3><p>MLX로 LoRA 어댑터를 학습하고, 실행마다 학습 개요와 실행 로그를 봅니다.</p></div><div><h3>내보내기</h3><p>MLX 어댑터와 추론용 산출물을 정리해 내보냅니다.</p></div></div></div>
+<div data-l="de"><h2 class="h-l center">Vom Datensatz zum Adapter, in einem Workspace.</h2><p class="sec-sub">LoRAbit hilft, einen lokalen LoRA-Workflow auf MLX-Basis zu organisieren: Datensätze vorbereiten, Modellordner prüfen, Preflight-Prüfungen ausführen, Adapter trainieren und Ergebnisse exportieren, alles in einem Workspace.</p><div class="gcard feat"><div><h3>Sitzungsbasierter Ablauf</h3><p>Lokales LoRA-Training bleibt als Sitzungen in einem Workspace geordnet.</p></div><div><h3>Datensatzvorbereitung</h3><p>Bereiten Sie Datensätze aus unterstützten lokalen Dateien und Ordnern vor.</p></div><div><h3>Modellprüfung</h3><p>Prüfen Sie lokale Modellordner und sehen Sie sich den Kompatibilitätsbericht an.</p></div><div><h3>Preflight-Prüfungen</h3><p>Führen Sie vor dem Training vorsichtige Prüfungen aus und lesen Sie die Preflight-Zusammenfassung.</p></div><div><h3>Training mit MLX</h3><p>Trainieren Sie LoRA-Adapter mit MLX und verfolgen Sie jeden Lauf mit Trainingsübersicht und Ausführungsprotokoll.</p></div><div><h3>Export</h3><p>Ordnen Sie MLX-Adapter und inferenzbereite Exporte.</p></div></div></div>
+<div data-l="fr"><h2 class="h-l center">Du jeu de données à l’adaptateur, dans un seul espace.</h2><p class="sec-sub">LoRAbit aide à organiser un flux LoRA local basé sur MLX : préparer les jeux de données, inspecter les dossiers de modèles, lancer des vérifications Preflight, entraîner des adaptateurs et exporter les résultats depuis un seul espace de travail.</p><div class="gcard feat"><div><h3>Travail par sessions</h3><p>L’entraînement LoRA local reste organisé en sessions dans un espace de travail.</p></div><div><h3>Préparation des données</h3><p>Préparez des jeux de données à partir de fichiers et dossiers locaux pris en charge.</p></div><div><h3>Inspection de modèle</h3><p>Inspectez les dossiers de modèles locaux et consultez le rapport de compatibilité.</p></div><div><h3>Vérifications Preflight</h3><p>Lancez des vérifications prudentes avant l’entraînement et lisez le résumé Preflight.</p></div><div><h3>Entraînement MLX</h3><p>Entraînez des adaptateurs LoRA avec MLX et suivez chaque exécution avec l’aperçu d’entraînement et le journal.</p></div><div><h3>Export</h3><p>Organisez les adaptateurs MLX et les exports prêts pour l’inférence.</p></div></div></div>
+<div data-l="ja"><h2 class="h-l center">データセットからアダプターまで、ひとつのワークスペースで。</h2><p class="sec-sub">LoRAbit は MLX ベースのローカル LoRA ワークフローを整理します。データセットの準備、モデルフォルダの検査、Preflight チェック、アダプターの学習、結果のエクスポートをひとつのワークスペースで行えます。</p><div class="gcard feat"><div><h3>セッション単位の作業</h3><p>ローカルの LoRA 学習をワークスペース内のセッションとして整理します。</p></div><div><h3>データセットの準備</h3><p>対応するローカルのファイルやフォルダからデータセットを準備します。</p></div><div><h3>モデル検査</h3><p>ローカルのモデルフォルダを検査し、互換性レポートを確認できます。</p></div><div><h3>Preflight チェック</h3><p>学習前に慎重なチェックを実行し、Preflight 概要を確認できます。</p></div><div><h3>MLX による学習</h3><p>MLX で LoRA アダプターを学習し、実行ごとに学習概要と実行ログを確認できます。</p></div><div><h3>エクスポート</h3><p>MLX アダプターと推論用の成果物を整理して書き出します。</p></div></div></div>
+<div data-l="es"><h2 class="h-l center">Del conjunto de datos al adaptador, en un solo workspace.</h2><p class="sec-sub">LoRAbit ayuda a organizar un flujo LoRA local basado en MLX: preparar conjuntos de datos, inspeccionar carpetas de modelos, ejecutar verificaciones previas, entrenar adaptadores y exportar resultados desde un solo workspace.</p><div class="gcard feat"><div><h3>Trabajo por sesiones</h3><p>El entrenamiento LoRA local se mantiene organizado en sesiones dentro de un workspace.</p></div><div><h3>Preparación de datos</h3><p>Prepare conjuntos de datos a partir de archivos y carpetas locales compatibles.</p></div><div><h3>Inspección de modelos</h3><p>Inspeccione carpetas de modelos locales y revise el informe de compatibilidad.</p></div><div><h3>Verificación previa</h3><p>Ejecute comprobaciones prudentes antes de entrenar y lea el resumen de verificación previa.</p></div><div><h3>Entrenamiento con MLX</h3><p>Entrene adaptadores LoRA con MLX y siga cada ejecución con la descripción del entrenamiento y el registro.</p></div><div><h3>Exportación</h3><p>Organice adaptadores MLX y exportaciones listas para inferencia.</p></div></div></div>
+</div></section>
+<section class="sec"><div class="wrap">
+<div data-l="en"><h2 class="h-l center">Your work stays on your Mac.</h2><p class="sec-sub">LoRAbit is designed for local, on-device use.</p><div class="gcard facts list"><div class="row"><strong>Platform</strong><span>Mac</span></div><div class="row"><strong>Account</strong><span>Not required</span></div><div class="row"><strong>Cloud sync</strong><span>None</span></div><div class="row"><strong>Where files live</strong><span>The workspace you choose</span></div><div class="row"><strong>Analytics and ads</strong><span>None</span></div><div class="row"><strong>Languages</strong><span>English, 한국어, Deutsch, Français, 日本語, Español</span></div></div><p class="sec-more"><a class="lnk" href="privacy.html">Read the privacy policy</a></p><p class="sec-more note">Privacy, support, feedback, or partnership inquiries: <a href="mailto:shteosis@gmail.com">shteosis@gmail.com</a></p></div>
+<div data-l="ko"><h2 class="h-l center">작업은 Mac에 남습니다.</h2><p class="sec-sub">LoRAbit는 로컬 온디바이스 사용을 전제로 설계되었습니다.</p><div class="gcard facts list"><div class="row"><strong>플랫폼</strong><span>Mac</span></div><div class="row"><strong>계정</strong><span>필요 없음</span></div><div class="row"><strong>클라우드 동기화</strong><span>없음</span></div><div class="row"><strong>파일 위치</strong><span>내가 고른 워크스페이스</span></div><div class="row"><strong>분석·광고</strong><span>없음</span></div><div class="row"><strong>언어</strong><span>English, 한국어, Deutsch, Français, 日本語, Español</span></div></div><p class="sec-more"><a class="lnk" href="privacy.html">개인정보 처리방침 보기</a></p><p class="sec-more note">개인정보, 지원, 의견, 제휴 문의: <a href="mailto:shteosis@gmail.com">shteosis@gmail.com</a></p></div>
+<div data-l="de"><h2 class="h-l center">Ihre Arbeit bleibt auf Ihrem Mac.</h2><p class="sec-sub">LoRAbit ist für die lokale Nutzung auf dem Gerät ausgelegt.</p><div class="gcard facts list"><div class="row"><strong>Plattform</strong><span>Mac</span></div><div class="row"><strong>Konto</strong><span>Nicht erforderlich</span></div><div class="row"><strong>Cloud-Synchronisierung</strong><span>Keine</span></div><div class="row"><strong>Speicherort</strong><span>Der Workspace Ihrer Wahl</span></div><div class="row"><strong>Analyse und Werbung</strong><span>Keine</span></div><div class="row"><strong>Sprachen</strong><span>English, 한국어, Deutsch, Français, 日本語, Español</span></div></div><p class="sec-more"><a class="lnk" href="privacy.html">Datenschutzerklärung lesen</a></p><p class="sec-more note">Datenschutz, Support, Feedback oder Partnerschaftsanfragen: <a href="mailto:shteosis@gmail.com">shteosis@gmail.com</a></p></div>
+<div data-l="fr"><h2 class="h-l center">Votre travail reste sur votre Mac.</h2><p class="sec-sub">LoRAbit est conçu pour une utilisation locale sur l’appareil.</p><div class="gcard facts list"><div class="row"><strong>Plateforme</strong><span>Mac</span></div><div class="row"><strong>Compte</strong><span>Non requis</span></div><div class="row"><strong>Synchronisation cloud</strong><span>Aucune</span></div><div class="row"><strong>Emplacement des fichiers</strong><span>L’espace de travail choisi</span></div><div class="row"><strong>Analyse et publicité</strong><span>Aucune</span></div><div class="row"><strong>Langues</strong><span>English, 한국어, Deutsch, Français, 日本語, Español</span></div></div><p class="sec-more"><a class="lnk" href="privacy.html">Lire la politique de confidentialité</a></p><p class="sec-more note">Confidentialité, assistance, avis ou partenariats : <a href="mailto:shteosis@gmail.com">shteosis@gmail.com</a></p></div>
+<div data-l="ja"><h2 class="h-l center">作業は Mac に残ります。</h2><p class="sec-sub">LoRAbit はデバイス上でのローカル利用を前提に設計されています。</p><div class="gcard facts list"><div class="row"><strong>プラットフォーム</strong><span>Mac</span></div><div class="row"><strong>アカウント</strong><span>不要</span></div><div class="row"><strong>クラウド同期</strong><span>なし</span></div><div class="row"><strong>ファイルの場所</strong><span>選んだワークスペース</span></div><div class="row"><strong>分析・広告</strong><span>なし</span></div><div class="row"><strong>言語</strong><span>English, 한국어, Deutsch, Français, 日本語, Español</span></div></div><p class="sec-more"><a class="lnk" href="privacy.html">プライバシーポリシーを読む</a></p><p class="sec-more note">プライバシー、サポート、ご意見、提携のお問い合わせ： <a href="mailto:shteosis@gmail.com">shteosis@gmail.com</a></p></div>
+<div data-l="es"><h2 class="h-l center">Su trabajo se queda en su Mac.</h2><p class="sec-sub">LoRAbit está diseñado para uso local en el dispositivo.</p><div class="gcard facts list"><div class="row"><strong>Plataforma</strong><span>Mac</span></div><div class="row"><strong>Cuenta</strong><span>No es necesaria</span></div><div class="row"><strong>Sincronización en la nube</strong><span>Ninguna</span></div><div class="row"><strong>Ubicación de archivos</strong><span>El workspace que elija</span></div><div class="row"><strong>Análisis y publicidad</strong><span>Ninguno</span></div><div class="row"><strong>Idiomas</strong><span>English, 한국어, Deutsch, Français, 日本語, Español</span></div></div><p class="sec-more"><a class="lnk" href="privacy.html">Leer la política de privacidad</a></p><p class="sec-more note">Consultas de privacidad, soporte, comentarios o colaboración: <a href="mailto:shteosis@gmail.com">shteosis@gmail.com</a></p></div>
+</div></section>
+</main>
+<div id="lg-foot"></div>
 </body>
 </html>
